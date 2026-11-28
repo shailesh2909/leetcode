@@ -23,6 +23,7 @@
 | [2418-minimum-sum-of-squared-difference](https://github.com/shailesh2909/leetcode/tree/master/2418-minimum-sum-of-squared-difference) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shailesh2909/leetcode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/shailesh2909/leetcode/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3745-maximum-number-of-items-from-sale-ii](https://github.com/shailesh2909/leetcode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/shailesh2909/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/shailesh2909/leetcode/tree/master/4084-maximize-sum-of-squares-of-digits) |
 ## Bracket Sequences
@@ -46,6 +47,7 @@
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/shailesh2909/leetcode/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/shailesh2909/leetcode/tree/master/3702-maximum-subarray-with-equal-products) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/shailesh2909/leetcode/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3745-maximum-number-of-items-from-sale-ii](https://github.com/shailesh2909/leetcode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/shailesh2909/leetcode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/shailesh2909/leetcode/tree/master/3950-maximum-k-to-sort-a-permutation) |
 | [4041-climbing-stairs-ii](https://github.com/shailesh2909/leetcode/tree/master/4041-climbing-stairs-ii) |
@@ -67,6 +69,7 @@
 | ------- |
 | [2210-find-target-indices-after-sorting-array](https://github.com/shailesh2909/leetcode/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/shailesh2909/leetcode/tree/master/2418-minimum-sum-of-squared-difference) |
+| [3745-maximum-number-of-items-from-sale-ii](https://github.com/shailesh2909/leetcode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/shailesh2909/leetcode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/shailesh2909/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4257-sum-of-sortable-integers](https://github.com/shailesh2909/leetcode/tree/master/4257-sum-of-sortable-integers) |
@@ -74,6 +77,7 @@
 |  |
 | ------- |
 | [2418-minimum-sum-of-squared-difference](https://github.com/shailesh2909/leetcode/tree/master/2418-minimum-sum-of-squared-difference) |
+| [3745-maximum-number-of-items-from-sale-ii](https://github.com/shailesh2909/leetcode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shailesh2909/leetcode/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Enumeration
 |  |
