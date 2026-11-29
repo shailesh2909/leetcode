@@ -174,6 +174,7 @@
 | ------- |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shailesh2909/leetcode/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2198-process-restricted-friend-requests](https://github.com/shailesh2909/leetcode/tree/master/2198-process-restricted-friend-requests) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -197,6 +198,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [2198-process-restricted-friend-requests](https://github.com/shailesh2909/leetcode/tree/master/2198-process-restricted-friend-requests) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shailesh2909/leetcode/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
