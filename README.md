@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/shailesh2909/leetcode/tree/master/0079-word-search) |
+| [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shailesh2909/leetcode/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/shailesh2909/leetcode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2496-count-days-spent-together](https://github.com/shailesh2909/leetcode/tree/master/2496-count-days-spent-together) |
@@ -35,6 +36,7 @@
 | ------- |
 | [0079-word-search](https://github.com/shailesh2909/leetcode/tree/master/0079-word-search) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shailesh2909/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 | [1477-product-of-the-last-k-numbers](https://github.com/shailesh2909/leetcode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shailesh2909/leetcode/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -67,6 +69,7 @@
 ## Sorting
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/shailesh2909/leetcode/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/shailesh2909/leetcode/tree/master/2418-minimum-sum-of-squared-difference) |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/shailesh2909/leetcode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
@@ -93,6 +96,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/shailesh2909/leetcode/tree/master/0079-word-search) |
+| [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/shailesh2909/leetcode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 ## Matrix
@@ -129,6 +133,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/shailesh2909/leetcode/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shailesh2909/leetcode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/shailesh2909/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
@@ -172,6 +177,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shailesh2909/leetcode/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2198-process-restricted-friend-requests](https://github.com/shailesh2909/leetcode/tree/master/2198-process-restricted-friend-requests) |
@@ -194,6 +200,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 ## Graph Theory
 |  |
