@@ -13,6 +13,7 @@
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shailesh2909/leetcode/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/shailesh2909/leetcode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/shailesh2909/leetcode/tree/master/4220-minimum-operations-to-sort-a-string) |
+| [4264-first-matching-character-from-both-ends](https://github.com/shailesh2909/leetcode/tree/master/4264-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -254,4 +255,8 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/shailesh2909/leetcode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [4264-first-matching-character-from-both-ends](https://github.com/shailesh2909/leetcode/tree/master/4264-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
