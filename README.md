@@ -97,6 +97,7 @@
 | ------- |
 | [0079-word-search](https://github.com/shailesh2909/leetcode/tree/master/0079-word-search) |
 | [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/shailesh2909/leetcode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/shailesh2909/leetcode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 ## Matrix
@@ -201,10 +202,12 @@
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/shailesh2909/leetcode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 ## Graph Theory
 |  |
 | ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/shailesh2909/leetcode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [2198-process-restricted-friend-requests](https://github.com/shailesh2909/leetcode/tree/master/2198-process-restricted-friend-requests) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shailesh2909/leetcode/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
@@ -243,4 +246,12 @@
 |  |
 | ------- |
 | [4105-smallest-unique-subarray](https://github.com/shailesh2909/leetcode/tree/master/4105-smallest-unique-subarray) |
+## Topological Sort
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/shailesh2909/leetcode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/shailesh2909/leetcode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
