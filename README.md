@@ -15,6 +15,7 @@
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/shailesh2909/leetcode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/shailesh2909/leetcode/tree/master/4220-minimum-operations-to-sort-a-string) |
 | [4264-first-matching-character-from-both-ends](https://github.com/shailesh2909/leetcode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/shailesh2909/leetcode/tree/master/4346-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -263,6 +264,7 @@
 |  |
 | ------- |
 | [4264-first-matching-character-from-both-ends](https://github.com/shailesh2909/leetcode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/shailesh2909/leetcode/tree/master/4346-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
