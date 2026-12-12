@@ -31,6 +31,7 @@
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/shailesh2909/leetcode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/shailesh2909/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/shailesh2909/leetcode/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/shailesh2909/leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -59,6 +60,7 @@
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/shailesh2909/leetcode/tree/master/3950-maximum-k-to-sort-a-permutation) |
 | [4041-climbing-stairs-ii](https://github.com/shailesh2909/leetcode/tree/master/4041-climbing-stairs-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/shailesh2909/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/shailesh2909/leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/shailesh2909/leetcode/tree/master/4105-smallest-unique-subarray) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/shailesh2909/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/shailesh2909/leetcode/tree/master/4184-minimum-operations-to-sort-a-permutation) |
@@ -80,6 +82,7 @@
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/shailesh2909/leetcode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/shailesh2909/leetcode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/shailesh2909/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/shailesh2909/leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4257-sum-of-sortable-integers](https://github.com/shailesh2909/leetcode/tree/master/4257-sum-of-sortable-integers) |
 ## Heap (Priority Queue)
 |  |
@@ -121,6 +124,7 @@
 | [2496-count-days-spent-together](https://github.com/shailesh2909/leetcode/tree/master/2496-count-days-spent-together) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/shailesh2909/leetcode/tree/master/3702-maximum-subarray-with-equal-products) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/shailesh2909/leetcode/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/shailesh2909/leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/shailesh2909/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4257-sum-of-sortable-integers](https://github.com/shailesh2909/leetcode/tree/master/4257-sum-of-sortable-integers) |
 ## Dynamic Programming
