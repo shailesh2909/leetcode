@@ -7,6 +7,7 @@
 | [0079-word-search](https://github.com/shailesh2909/leetcode/tree/master/0079-word-search) |
 | [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shailesh2909/leetcode/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [1954-replace-all-digits-with-characters](https://github.com/shailesh2909/leetcode/tree/master/1954-replace-all-digits-with-characters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/shailesh2909/leetcode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2496-count-days-spent-together](https://github.com/shailesh2909/leetcode/tree/master/2496-count-days-spent-together) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shailesh2909/leetcode/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
