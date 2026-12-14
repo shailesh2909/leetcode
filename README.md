@@ -46,6 +46,7 @@
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 | [1477-product-of-the-last-k-numbers](https://github.com/shailesh2909/leetcode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shailesh2909/leetcode/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/shailesh2909/leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/shailesh2909/leetcode/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2342-minimum-average-difference](https://github.com/shailesh2909/leetcode/tree/master/2342-minimum-average-difference) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/shailesh2909/leetcode/tree/master/2418-minimum-sum-of-squared-difference) |
@@ -114,6 +115,7 @@
 | ------- |
 | [0079-word-search](https://github.com/shailesh2909/leetcode/tree/master/0079-word-search) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/shailesh2909/leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/shailesh2909/leetcode/tree/master/4205-minimum-xor-path-in-a-grid) |
 ## Math
 |  |
@@ -133,6 +135,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/shailesh2909/leetcode/tree/master/0070-climbing-stairs) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shailesh2909/leetcode/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/shailesh2909/leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/shailesh2909/leetcode/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [4041-climbing-stairs-ii](https://github.com/shailesh2909/leetcode/tree/master/4041-climbing-stairs-ii) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/shailesh2909/leetcode/tree/master/4205-minimum-xor-path-in-a-grid) |
