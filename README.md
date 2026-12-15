@@ -46,6 +46,7 @@
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
 | [1477-product-of-the-last-k-numbers](https://github.com/shailesh2909/leetcode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shailesh2909/leetcode/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2103-find-all-groups-of-farmland](https://github.com/shailesh2909/leetcode/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/shailesh2909/leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/shailesh2909/leetcode/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2342-minimum-average-difference](https://github.com/shailesh2909/leetcode/tree/master/2342-minimum-average-difference) |
@@ -109,12 +110,14 @@
 | [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/shailesh2909/leetcode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
+| [2103-find-all-groups-of-farmland](https://github.com/shailesh2909/leetcode/tree/master/2103-find-all-groups-of-farmland) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/shailesh2909/leetcode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 ## Matrix
 |  |
 | ------- |
 | [0079-word-search](https://github.com/shailesh2909/leetcode/tree/master/0079-word-search) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
+| [2103-find-all-groups-of-farmland](https://github.com/shailesh2909/leetcode/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/shailesh2909/leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/shailesh2909/leetcode/tree/master/4205-minimum-xor-path-in-a-grid) |
 ## Math
@@ -217,6 +220,7 @@
 | [1308-smallest-string-with-swaps](https://github.com/shailesh2909/leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/shailesh2909/leetcode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/shailesh2909/leetcode/tree/master/1380-number-of-closed-islands) |
+| [2103-find-all-groups-of-farmland](https://github.com/shailesh2909/leetcode/tree/master/2103-find-all-groups-of-farmland) |
 ## Graph Theory
 |  |
 | ------- |
