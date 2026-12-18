@@ -59,6 +59,7 @@
 | [3702-maximum-subarray-with-equal-products](https://github.com/shailesh2909/leetcode/tree/master/3702-maximum-subarray-with-equal-products) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/shailesh2909/leetcode/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/shailesh2909/leetcode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/shailesh2909/leetcode/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/shailesh2909/leetcode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/shailesh2909/leetcode/tree/master/3950-maximum-k-to-sort-a-permutation) |
 | [4041-climbing-stairs-ii](https://github.com/shailesh2909/leetcode/tree/master/4041-climbing-stairs-ii) |
@@ -142,6 +143,7 @@
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shailesh2909/leetcode/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/shailesh2909/leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/shailesh2909/leetcode/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/shailesh2909/leetcode/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [4041-climbing-stairs-ii](https://github.com/shailesh2909/leetcode/tree/master/4041-climbing-stairs-ii) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/shailesh2909/leetcode/tree/master/4205-minimum-xor-path-in-a-grid) |
 ## Memoization
@@ -246,6 +248,7 @@
 | ------- |
 | [1477-product-of-the-last-k-numbers](https://github.com/shailesh2909/leetcode/tree/master/1477-product-of-the-last-k-numbers) |
 | [2342-minimum-average-difference](https://github.com/shailesh2909/leetcode/tree/master/2342-minimum-average-difference) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/shailesh2909/leetcode/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -283,4 +286,8 @@
 |  |
 | ------- |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/shailesh2909/leetcode/tree/master/3860-resulting-string-after-adjacent-removals) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/shailesh2909/leetcode/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
